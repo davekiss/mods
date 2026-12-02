@@ -65,6 +65,12 @@
         "url": "https://github.com/davekiss/agentcam.git"
       },
       "homepage": "https://github.com/davekiss/agentcam"
+    },
+    {
+      "name": "provetests",
+      "description": "At every Stop, runs Claude's new tests on the code from before the turn and sends back the ones that can't fail",
+      "source": "./provetests",
+      "homepage": "https://github.com/davekiss/mods/tree/main/provetests"
     }
   ]
 }

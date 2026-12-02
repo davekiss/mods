@@ -1,0 +1,8 @@
+{
+  "name": "provetests",
+  "version": "0.1.0",
+  "author": { "name": "Dave Kiss", "url": "https://github.com/davekiss" },
+  "license": "MIT",
+  "description": "At the end of every turn, runs the tests Claude just wrote against the code from before the turn. A new test that still passes there can't catch the change, and Claude is sent back to fix it.",
+  "keywords": ["tests", "tdd", "stop-hook", "quality"]
+}
